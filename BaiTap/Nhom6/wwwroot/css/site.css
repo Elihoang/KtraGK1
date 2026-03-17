@@ -1,0 +1,240 @@
+* { margin: 0; padding: 0; }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#templatemo_header_wrapper {
+    width: 100%;
+}
+
+#templatemo_header {
+    width: 960px;
+    margin: 0 auto;
+    padding: 30px 0 20px 0;
+}
+
+#site_title {
+    float: left;
+}
+
+#site_title a {
+    font-size: 32px;
+    color: #727272;
+    text-decoration: none;
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+}
+
+#site_title a span {
+    color: #6eb71a;
+}
+
+#site_title p {
+    font-size: 11px;
+    color: #999999;
+    margin: 5px 0 0 53px;
+    font-family: Tahoma, sans-serif;
+}
+
+#templatemo_menu_wrapper {
+    width: 100%;
+    background-color: #171717;
+}
+
+#templatemo_menu {
+    width: 960px;
+    margin: 0 auto;
+    height: 48px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#templatemo_menu ul {
+    list-style: none;
+    display: flex;
+}
+
+#templatemo_menu ul li {
+    border-right: 1px solid #2a2a2a;
+}
+
+#templatemo_menu ul li:first-child {
+    border-left: 1px solid #2a2a2a;
+}
+
+#templatemo_menu ul li a {
+    display: block;
+    height: 48px;
+    padding: 0 30px;
+    color: #6eb71a;
+    text-decoration: none;
+    font-size: 12px;
+    text-align: center;
+    box-sizing: border-box;
+    padding-top: 10px;
+    font-family: Arial, sans-serif;
+}
+
+#templatemo_menu ul li a .arrow {
+    display: block;
+    font-size: 8px;
+    margin-top: 2px;
+}
+
+#templatemo_menu ul li a.current {
+    color: #ffffff;
+}
+
+#templatemo_menu ul li a.current .arrow {
+    color: #ffffff;
+}
+
+#search_box {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+#search_box form {
+    display: flex;
+    align-items: center;
+}
+
+#search_box input[type="text"] {
+    background-color: #3b3b3b;
+    border: 1px solid #111;
+    color: #ffffff;
+    width: 150px;
+    height: 22px;
+    padding: 0 5px;
+    font-size: 11px;
+    margin-right: -1px;
+}
+
+#search_box button {
+    background-color: #6eb71a;
+    border: none;
+    color: #ffffff;
+    height: 24px;
+    width: 26px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+#templatemo_main {
+    flex-grow: 1;
+    width: 960px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+#templatemo_footer_wrapper {
+    width: 100%;
+    background-color: #111111;
+    border-top: 5px solid #6eb71a;
+    padding: 20px 0;
+    color: #999999;
+}
+
+#templatemo_footer {
+    width: 960px;
+    margin: 0 auto;
+    text-align: right;
+    font-size: 12px;
+}
+
+#templatemo_footer a {
+    color: #6eb71a;
+    text-decoration: none;
+}
+
+/* Home Page Specific Styles */
+#templatemo_slider {
+    width: 960px;
+    height: 300px;
+    margin: 0 auto 40px auto;
+    /* Banner được yêu cầu để trống, có thể thêm background tĩnh vào đây nếu muốn */
+}
+
+.col_w960 { width: 960px; clear: both; margin: 0 auto; }
+.col_w450 { width: 450px; }
+.float_l { float: left; }
+.float_r { float: right; }
+.cleaner { clear: both; width: 100%; height: 0px; font-size: 0px; }
+
+.col_w960 h2 {
+    font-size: 26px;
+    color: #111111;
+    font-weight: normal;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+}
+
+.wwd_box {
+    margin-bottom: 40px;
+    min-height: 120px;
+}
+
+.wwd_box img {
+    float: left;
+    margin-right: 30px;
+    width: 64px;
+    height: 64px;
+}
+
+.wwd_box h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.wwd_box h3 a {
+    color: #006699;
+    text-decoration: none;
+}
+
+.wwd_box h3 a:hover {
+    text-decoration: underline;
+}
+
+.wwd_box p {
+    font-size: 12px;
+    line-height: 1.8em;
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.wwd_box p a, .wwd_box p strong {
+    color: #e56613;
+    text-decoration: none;
+}
+
+.wwd_box p a:hover {
+    text-decoration: underline;
+}
+
+.more {
+    display: inline-block;
+    padding: 4px 25px;
+    background: #84ce24;
+    background: linear-gradient(to bottom, #9bde3d 0%, #6cad0e 100%);
+    color: #111111;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 12px;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+.more:hover {
+    background: linear-gradient(to bottom, #aef34c 0%, #7cc415 100%);
+    text-decoration: none;
+    color: #111111;
+}
